@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Audio files
+app/src/main/res/raw/
+*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
