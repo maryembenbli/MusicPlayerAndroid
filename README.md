@@ -76,15 +76,6 @@ Audio focus, `MediaPlayer` resource release, and UI state are properly synchroni
 
 ---
 
-## 📸 Screenshots
-
-| Home Screen | Now Playing |
-|:-----------:|:-----------:|
-| ![Home](screenshots/home.png) | ![Player](screenshots/player.png) |
-
-> _Add your screenshots to the `screenshots/` folder and they will appear here._
-
----
 
 ## 🗺️ Roadmap
 
